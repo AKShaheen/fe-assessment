@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Program {
+  id                  String    @id @default(uuid())
+  name                String
+  description         String?
+  total_hours         Int
+  status              String    @default("active") // active, archived
+  created_at          DateTime  @default(now())
+  updated_at          DateTime  @updatedAt
+  students            Student[]
+}
+
+model Student {
+  id                  String    @id @default(uuid())
+  first_name          String
+  last_name           String
+  email               String    @unique
+  phone               String?
+  photo_url           String?
+  status              String    @default("active") // active, inactive, graduated
+  enrollment_date     DateTime  @default(now())
+  program_id          String?
+  program             Program?  @relation(fields: [program_id], references: [id])
+  current_hours       Float     @default(0)
+  address             String?
+  city                String?
+  state               String?
+  zip_code            String?
+  date_of_birth       DateTime?
+  gender              String?
+  notes               String?
+  created_at          DateTime  @default(now())
+  updated_at          DateTime  @updatedAt
+  attendance_records  AttendanceRecord[]
+}
+
+model AttendanceRecord {
+  id                  String    @id @default(uuid())
+  student_id          String
+  student             Student   @relation(fields: [student_id], references: [id], onDelete: Cascade)
+  date                DateTime  @db.Date
+  clock_in            DateTime
+  clock_out           DateTime?
+  total_hours         Float?
+  notes               String?
+  created_at          DateTime  @default(now())
+
+  @@index([student_id, date])
+}
