@@ -80,7 +80,7 @@ All endpoints are under `/api/`. The backend is complete and working.
 
 ## Tasks
 
-### Task 1: Project Setup (Estimated: 1.5 hours)
+### Task 1: Project Setup
 
 Set up the frontend tooling and project architecture:
 
@@ -94,7 +94,7 @@ Set up the frontend tooling and project architecture:
 
 ---
 
-### Task 2: Refactor (Estimated: 2.5 hours)
+### Task 2: Refactor
 
 The file `src/components/StudentList.tsx` is a working but poorly written component. Your task:
 
@@ -116,7 +116,7 @@ The file `src/components/StudentList.tsx` is a working but poorly written compon
 
 ---
 
-### Task 3: Build Features (Estimated: 5 hours)
+### Task 3: Build Features
 
 Build the following pages/features from scratch. **There is no Figma design** â€” use your judgment to create a clean, professional UI.
 
@@ -148,7 +148,7 @@ Build the following pages/features from scratch. **There is no Figma design** â€
 
 ---
 
-### Task 4: Bonus (Estimated: 1 hour)
+### Task 4: Bonus
 
 These are not required but will strengthen your submission:
 
