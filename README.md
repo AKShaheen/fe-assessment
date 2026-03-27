@@ -33,7 +33,7 @@ Once the dev server is running, verify the API is working by visiting: `http://l
 ## Submission
 
 1. Copy this repo to a **private repository** under your own GitHub account
-2. Add `akshaheen` as a collaborator
+2. Add `AKShaheen` as a collaborator
 3. Work on a branch called `assessment/[your-name]`
 4. Commit your work regularly with clear, descriptive commit messages
 5. When finished, open a Pull Request from your branch to `main` within your repo
