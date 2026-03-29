@@ -1,4 +1,6 @@
 import './globals.css';
+import { Providers } from './providers';
+import { AppShell } from '@/components/layout/app-shell';
 
 export const metadata = {
   title: 'Student Management',
@@ -11,8 +13,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" suppressHydrationWarning>
+      <body className="root bg-stone-50 text-stone-900 dark:bg-neutral-950 dark:text-neutral-100">
+        <Providers>
+          <AppShell>{children}</AppShell>
+        </Providers>
+      </body>
     </html>
   );
 }
